@@ -24,7 +24,9 @@ From a clean install just issue these following commands to run the installer:
 
 Requirements:
 
-Openwrt 19.x and above (Recommend running it on a Wifi-Pineapple Tetra with firmware 2.6.1)
+Runs with cron from init.d on the Wifi-Pineapple best on version 2.7.0 and above.
+
+Openwrt 19.x and above (Recommend running it on a Wifi-Pineapple Tetra with firmware 2.7.0)
 
 50MB Minimum Free Space Required (100MB Minimum Free Space Recommended)
 
