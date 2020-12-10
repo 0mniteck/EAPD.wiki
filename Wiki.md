@@ -5,8 +5,6 @@ A module is present for easy access on the Wifi-Pineapple PineAP Management Inte
 
 Installation:
 
-     cd
-
      opkg update && opkg install git-http
 
      git clone https://github.com/0mniteck/EAPD
@@ -34,8 +32,6 @@ Scanning Mode: This is the mode in which the tool starts to discover Evil APs an
 
 Just issue these following commands to run the uninstaller:
 
-     cd
-
      cd EAPD
 
      chmod 744 UNINSTALL.sh && chmod +x UNINSTALL.sh 
@@ -44,12 +40,12 @@ Just issue these following commands to run the uninstaller:
 
 Requirements:
 
-Runs with cron from init.d on the Wifi-Pineapple, best on version 2.7.0 and above.
+Runs with cron from init.d on the Wifi-Pineapple, best on the MK7.
 
-Openwrt 19.x and above (Recommend running it on a Wifi-Pineapple Tetra with firmware 2.7.0)
+Openwrt 19.x and above (Recommend running it on a Wifi-Pineapple MK7)
 
 50MB Minimum Free Space Required (100MB Minimum Free Space Recommended)
 
-     If you have a low memory device like the Wifi-Pineapple Nano then you need to add external storage,
-     and use extroot to have enough space for a full python installation.
+     If you have a low memory device like the Wifi-Pineapple Nano then you need to add external storage with an extroot to have enough space 
+     for a full python installation.
      Check the following URL: https://openwrt.org/docs/guide-user/additional-software/extroot_configuration
