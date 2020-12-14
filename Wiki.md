@@ -44,6 +44,6 @@ Runs with cron from init.d on Openwrt 19.x and above (Recommend running it on a 
 
 50MB Minimum Free Space Required (100MB Minimum Free Space Recommended)
 
-     If you have a low memory,swap, or a flash device like the Wifi-Pineapple Tetra or Nano then you need to add external storage
-     with an extroot have enough space for a full python installation.
+     If you have a low memory,swap, or a flash device like the Wifi-Pineapple Tetra or Nano then you need
+     to add external storage with an extroot have enough space for a full python installation.
      Check the following URL: https://openwrt.org/docs/guide-user/additional-software/extroot_configuration
