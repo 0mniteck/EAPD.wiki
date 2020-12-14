@@ -31,7 +31,7 @@ Learning Mode: This Mode can be invoked with the “L” switch. When running th
 Scanning Mode: This is the mode in which the tool starts to discover Evil APs and notify the administrator whenever one is discovered.
 
      This mode can be invoked with '/etc/init.d/eapdd start'
-     or schedule regular runs by invoking '/etc/init.d/cron enable && reboot'
+     or schedule regular runs by invoking '/etc/init.d/cron enable && /etc/init.d/cron start'
 
 Just issue these following commands to run the uninstaller:
 
