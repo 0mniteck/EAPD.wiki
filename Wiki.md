@@ -1,7 +1,7 @@
 Evil Access Point Defender (EAPD) is an application that helps wireless network admins discover and prevent bad access points from attacking wireless network users. It's a configurable intrusion detection/intervention system for wifi.
 
 This release comes with an installer for the Wifi-Pineapple.
-A module is present for easy access on the Wifi-Pineapple PineAP Management Interface.
+A module is WIP for easy access on the Wifi-Pineapple PineAP Management Interface.
 
 Installation:
 
@@ -40,12 +40,10 @@ Just issue these following commands to run the uninstaller:
 
 Requirements:
 
-Runs with cron from init.d on the Wifi-Pineapple, best on the MK7.
-
-Openwrt 19.x and above (Recommend running it on a Wifi-Pineapple MK7)
+Runs with cron from init.d on Openwrt 19.x and above (Recommend running it on a Wifi-Pineapple MK7)
 
 50MB Minimum Free Space Required (100MB Minimum Free Space Recommended)
 
-     If you have a low memory device like the Wifi-Pineapple Nano then you need to add external storage with an extroot to have enough space 
-     for a full python installation.
+     If you have a low memory,swap, or a flash device like the Wifi-Pineapple Tetra or Nano then you need to add external storage
+     with an extroot have enough space for a full python installation.
      Check the following URL: https://openwrt.org/docs/guide-user/additional-software/extroot_configuration
