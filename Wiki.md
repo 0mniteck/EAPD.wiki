@@ -6,17 +6,17 @@ A module for the Wifi-Pineapple Management Interface is currently being written.
 
 Installation:
 
-     opkg update && opkg install git-http
+    opkg update && opkg install git-http
 
-     git clone https://github.com/0mniteck/EAPD
+    git clone https://github.com/0mniteck/EAPD
 
-     cd EAPD
+    cd EAPD
 
-     chmod 744 INSTALL.sh && chmod +x INSTALL.sh 
+    chmod 744 INSTALL.sh && chmod +x INSTALL.sh 
 
-     ./INSTALL.sh
+    ./INSTALL.sh
 
-     #Then add the password you set in MYSQL_SECURE_INSTALLATION to line 666 of /root/eapd.py
+    #Then add the password you set in MYSQL_SECURE_INSTALLATION to line 666 of /root/eapd.py
 
 The application can be run in regular intervals to protect your wireless network from Evil Twin like attacks. By configuring the tool you can get notifications sent to your email whenever an evil access point is discovered. Additionally you can configure the tool to perform DoS on the legitimate wireless users to prevent them from connecting to the discovered evil AP in order to give the administrator more time to react. However, notice that the DoS will only be performed for evil APs which have the same SSID but different BSSID (AP’s MAC address) or running on a different channel. This is to avoid DoS your legitimate network. It will also create an auditable log in the CloudC2 server and to a cronitor link of your choice.
 
@@ -26,20 +26,20 @@ Evil AP with a different BSSID address Evil AP with the same BSSID as the legiti
 
 Learning Mode: This Mode can be invoked with the “L” switch. When running the tool in this mode the tool will start by scanning for the available wireless networks. Then it lists all the found wireless networks with whitelisted APs. It also lists the whitelist APs and OUIs (tagged parameters). The tool also provides several options which allow you to add/remove SSIDs into/from whitelist. You need to whitelist your SSID first before running the tool in the Normal Mode. Moreover, you can configure Preventive Mode from “Update options -> Configure Preventive Mode”. First you need to set the Deauthentication time (in seconds) into a number bigger than 0 (setting the value to 0 will disable this mode). Then you need to set the number of time to repeat the attack. This is so important for attacking more than Evil AP because the tool cannot attack all of them in the same time (how can you attack several APs on different channels? Later on we will improve the tool and allow it to attack (in the same time) several APs in the same channel). The tool will attack the first Evil AP for specified deauthentication time then it will stop and attack the second one and so on. Be careful from increasing the Deatuth time so much because this may attack only one AP and leaving the others running. My recommendation is to set the Deauth time to something suitable such as 10 seconds and increasing the repeat time. Finally, you can configure admin notification by setting admin email, SMPT server address, SMTP username (complete email address) for authentication purpose, and SMTP password. You can use any account on Gmail or your internal SMTP server account.
 
-     Run Learning Mode before starting '/etc/init.d/cron' by issuing '/etc/init.d/eapdd L'
+    Run Learning Mode before starting '/etc/init.d/cron' by issuing '/etc/init.d/eapdd L'
 
 Scanning Mode: This is the mode in which the tool starts to discover Evil APs and notify the administrator whenever one is discovered.
 
-     This mode can be invoked with '/etc/init.d/eapdd start'
-     or schedule regular runs by invoking '/etc/init.d/cron enable && /etc/init.d/cron start'
+    This mode can be invoked with '/etc/init.d/eapdd start'
+    or schedule regular runs by invoking '/etc/init.d/cron enable && /etc/init.d/cron start'
 
 Just issue these following commands to run the uninstaller:
 
-     cd EAPD
+    cd EAPD
 
-     chmod 744 UNINSTALL.sh && chmod +x UNINSTALL.sh 
+    chmod 744 UNINSTALL.sh && chmod +x UNINSTALL.sh 
 
-     ./UNINSTALL.sh
+    ./UNINSTALL.sh
 
 Requirements:
 
