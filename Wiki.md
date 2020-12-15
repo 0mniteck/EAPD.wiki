@@ -50,3 +50,7 @@ Runs with cron from init.d on Openwrt 19.x and above (Recommend running it on a 
      If you have a low memory, swap, or a flash device like the Wifi-Pineapple Tetra or Nano then you need
      to add external storage with an extroot to be stable and have enough space to install full python.
      Check the following URL: https://openwrt.org/docs/guide-user/additional-software/extroot_configuration
+
+Updating:
+
+To update just reclone and run the installer again
