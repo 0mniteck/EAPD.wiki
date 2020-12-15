@@ -53,4 +53,4 @@ Runs with cron from init.d on Openwrt 19.x and above (Recommend running it on a 
 
 Updating:
 
-To update just reclone and run the installer again
+To update just reclone and run the installer again.
