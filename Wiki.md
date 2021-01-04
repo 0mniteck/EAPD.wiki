@@ -45,6 +45,8 @@ Requirements:
 
 Runs with cron from init.d on Openwrt 19.x and above (Recommend running it on a Wifi-Pineapple MK7)
 
+Have the PineAP Daemon off during scans.
+
 50MB Minimum Free Space Required (100MB Minimum Free Space Recommended)
 
     If you have a low memory, swap, or a flash device like the Wifi-Pineapple Tetra or Nano then you need an
