@@ -1,8 +1,8 @@
-Evil Access Point Defender (EAPD) is an application that helps wireless network admins discover and prevent bad access points from attacking wireless network users. It's a configurable intrusion detection/intervention system for wifi.
+Evil Access Point Defender (EAPD) is an application that helps wireless network admins discover and prevent bad access points from attacking wireless network users. It's a configurable intrusion detection/intervention system for wifi in 2.4Ghz and 5Ghz.
 
-This release comes with an installer for the Wifi-Pineapple, and has been integrated with the Hak5 CloudC2.
+This pre-release comes with a third-party installer for the Wifi-Pineapple, and has been integrated with the Hak5 CloudC2.
 
-A module for the Wifi-Pineapple Management Interface is currently being written.
+A module for the Wifi-Pineapple Management Interface is currently being developed and will be under review soon.
 
 Installation:
 
@@ -16,9 +16,7 @@ Installation:
 
     ./INSTALL.sh
 
-    #Then add the password you set in MYSQL_SECURE_INSTALLATION to line 666 of /root/eapd.py.
-
-The application can be run in regular intervals to protect your wireless network from Evil Twin like attacks. By configuring the tool you can get notifications sent to your email whenever an evil access point is discovered. Additionally you can configure the tool to perform DoS on the legitimate wireless users to prevent them from connecting to the discovered evil AP in order to give the administrator more time to react. However, notice that the DoS will only be performed for evil APs which have the same SSID but different BSSID (AP’s MAC address) or running on a different channel. This is to avoid DoS your legitimate network. It will also create an auditable log in the CloudC2 server and to a cronitor link of your choice.
+The application can be run in regular intervals to protect your wireless network from Evil Twin like attacks. By configuring the tool you can get notifications sent to your email whenever an evil access point is discovered. Additionally you can configure the tool to perform a deauth attack on the legitimate wireless users to prevent them from connecting to the discovered evil AP, in order to give the administrator more time to react. However, notice that the DoS will only be performed for evil APs which have the same SSID but different BSSID (AP’s MAC address) or running on a different channel. This is to avoid DoS your legitimate network. It will also create an auditable log in the CloudC2 server and to a cronitor link of your choice.
 
 The tool is able to discover Evil APs using one of the following characteristics:
 
@@ -43,17 +41,16 @@ Just issue these following commands to run the uninstaller:
 
 Requirements:
 
-Runs with cron from init.d on Openwrt 19.x and above (Recommend running it on a Wifi-Pineapple MK7)
-
 Have the PineAP Daemon off during scans.
+
+Runs with cron from init.d on Openwrt 19.x and above (Recommend running it on a Wifi-Pineapple MK7)
 
 50MB Minimum Free Space Required (100MB Minimum Free Space Recommended)
 
-    If you have a low memory, swap, or a flash device like the Wifi-Pineapple Tetra or Nano then you need an
+    If you have a low memory, no swap, or a flash device like the Wifi-Pineapple Tetra or Nano then you need an
     external storage with an extroot for it to be stable and have enough space for a full install of python.
     Check the following URL: https://openwrt.org/docs/guide-user/additional-software/extroot_configuration
-    With these devices you might also need an external wifi adapter to not disrupt the network, 
-    and then change the wireless_interface on line 739 of /root/eapd.py.
+    With these devices you might also need an external wifi adapter to not disrupt the network.
 
 Updating:
 
