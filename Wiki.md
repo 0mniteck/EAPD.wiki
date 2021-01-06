@@ -16,7 +16,7 @@ Installation:
 
     ./INSTALL.sh
 
-The application can be run in regular intervals to protect your wireless network from Evil Twin like attacks. By configuring the tool you can get notifications sent to your email whenever an evil access point is discovered. Additionally you can configure the tool to perform a deauth attack on the legitimate wireless users to prevent them from connecting to the discovered evil AP, in order to give the administrator more time to react. However, notice that the DoS will only be performed for evil APs which have the same SSID but different BSSID (AP’s MAC address) or running on a different channel. This is to avoid DoS your legitimate network. It will also create an auditable log in the CloudC2 server and to a cronitor link of your choice.
+The application can be run in regular intervals to protect your wireless network from Evil Twin like attacks. By configuring the tool you can get notifications sent to your email whenever an evil access point is discovered. Additionally you can configure the tool to perform a deauth attack on the legitimate wireless users to prevent them from connecting to the discovered evil AP, in order to give the administrator more time to react. However, notice that the deauth will only be performed for evil APs which have the same SSID but different BSSID (AP’s MAC address) or running on a different channel or different signal strength. This is to avoid deauthing your legitimate network. It will also send an auditable log to the CloudC2 server and to a cronitor link of your choice.
 
 The tool is able to discover Evil APs using one of the following characteristics:
 
@@ -41,7 +41,7 @@ Just issue these following commands to run the uninstaller:
 
 Requirements:
 
-Have the PineAP Daemon off during scans.
+Turn the PineAP Daemon off during scans.
 
 Runs with cron from init.d on Openwrt 19.x and above (Recommend running it on a Wifi-Pineapple MK7)
 
