@@ -1,4 +1,4 @@
-Evil Access Point Defender (EAPD) is an application that helps wireless network admins discover and prevent bad access points from attacking wireless network users. It's a configurable intrusion detection/response system for wifi in 2.4Ghz and 5Ghz.
+Evil Access Point Defender (EAPD) is an application that helps wireless network admins discover and prevent bad access points from attacking wireless network users. It's a configurable intrusion detection/response system for wifi in 2Ghz/5Ghz.
 
 This pre-release comes with a third-party installer for the Wifi-Pineapple, and has been integrated with the Hak5 CloudC2.
 
