@@ -12,7 +12,7 @@ Installation:
 
     cd EAPD
 
-    chmod 744 INSTALL.sh && chmod +x INSTALL.sh 
+    chmod +x INSTALL.sh 
 
     ./INSTALL.sh
 
@@ -37,7 +37,7 @@ Just issue these following commands to run the uninstaller:
 
     cd EAPD
 
-    chmod 744 UNINSTALL.sh && chmod +x UNINSTALL.sh 
+    chmod +x UNINSTALL.sh 
 
     ./UNINSTALL.sh
 
