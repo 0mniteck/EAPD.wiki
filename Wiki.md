@@ -6,8 +6,6 @@ A module for the Wifi-Pineapple Management Interface is currently being develope
 
 Installation:
 
-    opkg update && opkg install git-http
-
     git clone https://github.com/0mniteck/EAPD
 
     cd EAPD
