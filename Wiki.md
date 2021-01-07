@@ -39,7 +39,7 @@ Just issue these following commands to run the uninstaller:
 
 Requirements:
 
-Turn the PineAP Daemon off during scans.
+Turn the PineAP Daemon off during scans or use a different wireless interface.
 
 Runs with cron from init.d on Openwrt 19.x and above (Recommend running it on a Wifi-Pineapple MK7)
 
