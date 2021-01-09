@@ -4,8 +4,6 @@ This pre-release comes with a third-party installer for the Wifi-Pineapple, and 
 
 A module for the Wifi-Pineapple Management Interface is currently in development and will be under review soon.
 
-Python3 support is coming!
-
 Installation:
 
     git clone https://github.com/0mniteck/EAPD
