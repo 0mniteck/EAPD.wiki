@@ -46,7 +46,7 @@ Runs with cron from init.d on Openwrt 19.x and above (Recommend running it on a 
 50MB Minimum Free Space Required (100MB Minimum Free Space Recommended)
 
     If you have a low memory, no swap, or a flash device like the Wifi-Pineapple Tetra or Nano then you need
-    external storage mounted on /mnt for mysql to be stable and have enough space for all of python2.
+    external storage mounted on /mnt for mysql to be stable and have enough space for all of python2.7.
     Check the following URL: https://openwrt.org/docs/guide-user/additional-software/extroot_configuration
     With these devices you might also need an external wifi adapter to not disrupt the network.
 
