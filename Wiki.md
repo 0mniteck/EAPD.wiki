@@ -10,7 +10,7 @@ Installation:
 
     cd EAPD
 
-    chmod +x INSTALL.sh 
+    chmod +x INSTALL.sh
 
     ./INSTALL.sh
 
@@ -33,13 +33,13 @@ Just issue these following commands to run the uninstaller:
 
     cd EAPD
 
-    chmod +x UNINSTALL.sh 
+    chmod +x UNINSTALL.sh
 
     ./UNINSTALL.sh
 
 Requirements:
 
-Turn the PineAP Daemon off during scans or use a different wireless interface.
+Turn the PineAP Daemon off during scans or use a different wireless interface besides wlan0.
 
 Runs with cron from init.d on Openwrt 19.x and above (Recommend running it on a Wifi-Pineapple MK7)
 
