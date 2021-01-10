@@ -1,1 +1,1 @@
-This Package is Maintained on a Regular Basis By OMNITECK
+This Package and Wiki is Maintained on a Regular Basis By OMNITECK
